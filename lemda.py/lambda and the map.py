@@ -1,0 +1,6 @@
+num= list(map(int, input("please enter the number to make a list : ").split()))
+hello= list(filter(lambda number: number%2!=0, num))
+square=list(map(lambda h: h**2, hello))
+print(f"the original list is {num}")
+print(f"And the filterd list is {hello}")
+print(f"And the squared list is {square}")

@@ -1,0 +1,5 @@
+number=list(map(int, input("please enter the numbers : ").split()))
+a=list(filter(lambda x:x>20, number))
+b=list(map(lambda x:x*3, a))
+print(f"After the filteration the list is : {a}")
+print(f"After the filteration the multiplication list is : {b}")

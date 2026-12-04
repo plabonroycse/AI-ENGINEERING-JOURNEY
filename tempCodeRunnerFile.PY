@@ -1,0 +1,1 @@
+print(df[(df["Age"]>22 & (df["Marks"]>85))])
